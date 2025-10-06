@@ -7,7 +7,7 @@
 .container {
     width: 100%;
     margin: 0px auto;
-    max-width: 1180px; 
+    max-width: 1140px; 
   
 }
 
@@ -42,7 +42,7 @@ header span {
 }
 
 .text-wrapper {
-    max-width: 420px;
+    max-width: 425px;
 }
 
 .main-title {
